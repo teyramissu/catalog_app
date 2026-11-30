@@ -1,6 +1,15 @@
 # catalog_app
 
-A new Flutter project.
+# Tey Makeup Catalog (Lab 02)
+
+Name: TAGAO, ALTHEA KRISSA S.
+Section: BSIT251A
+
+## Layout choices and breakpoints
+I used LayoutBuilder to read the available width. Below 600 px the catalog shows a ListView.builder of ProductTiles, from 600 to 839 px a two-column GridView.builder, and from 840 px up a three-column grid, following the Material 3 window size class breakpoints. The cards use AspectRatio so the images do not stretch, and the text uses ellipsis so it does not overflow when the font size is larger. Both the light and dark themes come from one seed color using ColorScheme.fromSeed, and the AppBar button switches between them.
+
+## Screenshots
+See the `screenshots/` folder: list, 2-column grid, 3-column grid, detail screen, and dark mode.
 
 ## Getting Started
 
